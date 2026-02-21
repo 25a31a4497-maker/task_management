@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Task Management</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI',Roboto,sans-serif; }
+    body { background:#f0f7f0; display:flex; align-items:center; min-height:100vh; padding:1.5rem; flex-direction:column; }
+    .wrapper { max-width:1000px; width:100%; background:white; border-radius:32px; border:2px solid #2e7d32; }
+    .nav-bar { background:#1b5e20; padding:1rem 2rem; display:flex; gap:2rem; border-bottom:3px solid #2e7d32; flex-wrap:wrap; }
+    .nav-bar a { color:white; text-decoration:none; font-weight:600; }
+    .nav-bar a:hover { background:#2e7d32; border-radius:30px; padding:0.25rem 0.5rem; }
+    .main-content { padding:2.5rem 2rem; }
+    h1, h2 { color:#1b5e20; margin-bottom:1.5rem; }
+    .about-card { background:#e8f5e9; border-radius:30px; padding:2rem; border:3px solid #1b5e20; margin:2rem 0; }
+    p { color:#1b5e20; font-size:1.2rem; line-height:1.6; margin:1rem 0; }
+    .feature-list { list-style-type:'🌱 '; padding-left:2rem; }
+    .feature-list li { margin:0.7rem 0; font-weight:500; }
+    .btn { background:#2e7d32; color:white; padding:0.8rem 2.5rem; border-radius:40px; text-decoration:none; display:inline-block; font-weight:600; border:2px solid #1b5e20; }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="nav-bar">
+      <a href="homepage.html">🏠 HOME</a> <a href="login.html">🔐 LOGIN</a> <a href="dashboard.html">📊 DASHBOARD</a>
+      <a href="about.html">📄 ABOUT</a> <a href="help.html">❓ HELP</a> <a href="privacy.html">🛡️ PRIVACY</a>
+    </div>
+    <div class="main-content">
+      <h1>📌 About this project</h1>
+      <div class="about-card">
+        <h2>Task Management — student edition</h2>
+        <p>This website was built as a pure HTML + internal CSS demo. It uses only three colors: <span style="background:#1b5e20; color:white; padding:0.2rem 0.8rem; border-radius:20px;">dark green</span>, <span style="background:#2e7d32; color:white; padding:0.2rem 0.8rem; border-radius:20px;">medium green</span>, and white.</p>
+        <p><strong>🎯 Purpose:</strong> help students organize daily tasks, assignments, and reminders with a clean, centered layout. No JavaScript or external files — just static pages you can navigate.</p>
+        <h3>✨ Key features:</h3>
+        <ul class="feature-list">
+          <li>Login & signup forms (dashboard demo)</li>
+          <li>Add / manage tasks (placeholders)</li>
+          <li>Task list with priority tags</li>
+          <li>Reminder box & logout button</li>
+          <li>Help, privacy pages with navigation</li>
+        </ul>
+        <p style="margin-top:2rem;">Everything is styled inside <code style="background:white; padding:0.3rem 0.8rem; border-radius:20px;">&lt;style&gt;</code> tags — pure HTML website.</p>
+        <a href="homepage.html" class="btn">← BACK TO HOMEPAGE</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

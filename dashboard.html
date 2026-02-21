@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Task Management</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI',Roboto,sans-serif; }
+    body { background:#f0f7f0; display:flex; align-items:center; padding:1.5rem; flex-direction:column; }
+    .wrapper { max-width:1000px; width:100%; background:white; border-radius:32px; border:2px solid #2e7d32; }
+    .nav-bar { background:#1b5e20; padding:1rem 2rem; display:flex; gap:2rem; border-bottom:3px solid #2e7d32; flex-wrap:wrap; }
+    .nav-bar a { color:white; text-decoration:none; font-weight:600; }
+    .nav-bar a:hover { background:#2e7d32; border-radius:30px; padding:0.25rem 0.5rem; }
+    .main-content { padding:2.5rem 2rem; }
+    h1, h2, h3 { color:#1b5e20; margin-bottom:1rem; }
+    .welcome-badge { background:#e8f5e9; padding:1.5rem; border-radius:30px; border:3px solid #1b5e20; margin-bottom:2rem; }
+    .card { background:#e8f5e9; border-radius:28px; padding:1.8rem; margin:2rem 0; border:2px solid #1b5e20; }
+    .flex-row { display:flex; gap:1rem; align-items:center; flex-wrap:wrap; }
+    input, textarea { width:100%; padding:0.9rem 1.2rem; border:2px solid #2e7d32; border-radius:40px; margin-bottom:1rem; background:white; }
+    .btn { background:#2e7d32; color:white; border:none; padding:0.8rem 2rem; font-weight:600; border-radius:40px; cursor:pointer; box-shadow:0 4px 0 #1b5e20; border:2px solid #1b5e20; text-decoration:none; display:inline-block; }
+    .btn-small { padding:0.4rem 1.5rem; font-size:0.9rem; }
+    .task-item { display:flex; justify-content:space-between; background:white; padding:0.8rem 1.8rem; border-radius:40px; border:2px solid #2e7d32; margin:1rem 0; }
+    .reminder-box { background:white; border-radius:30px; padding:1rem; border:2px dashed #1b5e20; }
+    .logout-section { margin-top:2rem; text-align:right; }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="nav-bar">
+      <a href="homepage.html">🏠 HOME</a> <a href="login.html">🔐 LOGIN</a> <a href="dashboard.html">📊 DASHBOARD</a>
+      <a href="about.html">📄 ABOUT</a> <a href="help.html">❓ HELP</a> <a href="privacy.html">🛡️ PRIVACY</a>
+    </div>
+    <div class="main-content">
+      <div class="welcome-badge">
+        <h1>👋 Welcome back, Student!</h1>
+        <p style="color:#1b5e20;">Your tasks are ready.</p>
+      </div>
+
+      <!-- ADD TASK -->
+      <div class="card">
+        <h2>➕ Add new task</h2>
+        <div class="flex-row">
+          <input type="text" placeholder="e.g., Finish project report" style="flex:1;">
+          <button class="btn">ADD TASK</button>
+        </div>
+      </div>
+
+      <!-- MANAGE TASK placeholders (edit/delete) -->
+      <div class="card">
+        <h2>✏️ Manage tasks</h2>
+        <div class="task-item"><span>⚡ Review math homework</span> <span><span class="btn btn-small" style="background:#1b5e20;">Edit</span> <span class="btn btn-small" style="background:#1b5e20;">Delete</span></span></div>
+        <div class="task-item"><span>📌 Prepare presentation</span> <span><span class="btn btn-small">Edit</span> <span class="btn btn-small">Delete</span></span></div>
+        <p style="margin-top:1rem; color:#1b5e20;">(edit/delete placeholders active)</p>
+      </div>
+
+      <!-- TASK REMINDER textarea -->
+      <div class="card">
+        <h2>⏰ Task reminder</h2>
+        <textarea rows="3" placeholder="Write personal reminder... e.g., Submit assignment before 5pm">Finish group project by Friday</textarea>
+        <button class="btn" style="margin-top:1rem;">SAVE REMINDER</button>
+      </div>
+
+      <!-- TASK LIST 3 static samples -->
+      <div class="card">
+        <h2>📋 Your task list</h2>
+        <div class="task-item"><span>🔹 Read chapter 4 (due tomorrow)</span> <span class="badge" style="background:#1b5e20; color:white; padding:0.3rem 1rem; border-radius:30px;">High</span></div>
+        <div class="task-item"><span>🔹 Team meeting at 3pm</span> <span style="background:#2e7d32; color:white; padding:0.3rem 1rem; border-radius:30px;">Today</span></div>
+        <div class="task-item"><span>🔹 Water the plants</span> <span style="background:#e8f5e9; color:#1b5e20; padding:0.3rem 1rem; border-radius:30px;">Low</span></div>
+      </div>
+
+      <!-- logout button -->
+      <div class="logout-section">
+        <a href="homepage.html" class="btn" style="background:#1b5e20;">🚪 LOGOUT</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

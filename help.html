@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help | Task Management</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI',Roboto,sans-serif; }
+    body { background:#f0f7f0; display:flex; align-items:center; padding:1.5rem; flex-direction:column; }
+    .wrapper { max-width:1000px; width:100%; background:white; border-radius:32px; border:2px solid #2e7d32; }
+    .nav-bar { background:#1b5e20; padding:1rem 2rem; display:flex; gap:2rem; flex-wrap:wrap; border-bottom:3px solid #2e7d32; }
+    .nav-bar a { color:white; text-decoration:none; font-weight:600; }
+    .nav-bar a:hover { background:#2e7d32; border-radius:30px; padding:0.25rem 0.5rem; }
+    .main-content { padding:2.5rem 2rem; }
+    h1 { color:#1b5e20; border-left:12px solid #2e7d32; padding-left:1.5rem; margin-bottom:2rem; }
+    .help-grid { background:#e8f5e9; border-radius:30px; padding:2rem; border:3px solid #1b5e20; }
+    .step { background:white; border-radius:50px; padding:1rem 2rem; margin:1.2rem 0; border:2px solid #2e7d32; }
+    .contact-block { background:#1b5e20; color:white; border-radius:30px; padding:1.8rem; margin-top:2rem; }
+    .btn { background:#2e7d32; color:white; padding:0.8rem 2.2rem; border-radius:40px; text-decoration:none; display:inline-block; margin-top:1.5rem; font-weight:600; border:2px solid #1b5e20; }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="nav-bar">
+      <a href="homepage.html">🏠 HOME</a> <a href="login.html">🔐 LOGIN</a> <a href="dashboard.html">📊 DASHBOARD</a>
+      <a href="about.html">📄 ABOUT</a> <a href="help.html">❓ HELP</a> <a href="privacy.html">🛡️ PRIVACY</a>
+    </div>
+    <div class="main-content">
+      <h1>🆘 Help & instructions</h1>
+      <div class="help-grid">
+        <div class="step"><strong>1️⃣</strong> Use navigation bar to move between pages (Home, Login, Dashboard...).</div>
+        <div class="step"><strong>2️⃣</strong> On <em>login.html</em> you can fill demo forms; the dashboard button gives you access.</div>
+        <div class="step"><strong>3️⃣</strong> Inside <em>dashboard</em> you'll find add task, manage (edit/delete placeholders), reminder and a sample task list.</div>
+        <div class="step"><strong>4️⃣</strong> Use the LOGOUT button to return to homepage.</div>
+        <div class="step"><strong>5️⃣</strong> About, Help and Privacy give you more info — all internal CSS only.</div>
+        
+        <div class="contact-block">
+          <h3 style="color:white; border-bottom:2px solid white;">📞 Contact placeholder</h3>
+          <p style="color:white;">Email: help@taskmanager.student<br>📍 Campus library, room 201<br>Mon–Fri, 9am – 5pm</p>
+        </div>
+        <a href="homepage.html" class="btn">🏁 GO BACK HOME</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
